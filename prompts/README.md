@@ -1,6 +1,6 @@
 # Prompts
 
-Seven prompts I use, written so the AI works with you step by step. Each one:
+Eight prompts I use, written so the AI works with you step by step. Each one:
 
 1. asks you a few questions **one at a time**, with an example and a default you can accept,
 2. checks anything unclear or contradictory before going on, never guessing,
@@ -15,6 +15,7 @@ Every prompt follows Anthropic's **4D AI Fluency framework**: the prompt itself 
 |---|---|
 | [Two-company teardown research](company-teardown-research.md) | A sourced fact base with confidence tags for comparing two companies |
 | [Product teardown research brief](product-teardown.md) | A sourced, labelled fact sheet on one product, in a fixed order, ready for a teardown or LinkedIn post |
+| [Weekly AI briefing](weekly-ai-briefing.md) | What changed in AI in the last 7 days: models and prices, official guides, trending repos, real use cases, free tools, all sourced |
 | [Role requirements and question bank](role-question-bank.md) | What employers test for each role, plus 12 scenario questions per role |
 | [Simulated interviews](simulated-interviews.md) | AI role-played users to sharpen hypotheses (clearly labelled, never evidence) |
 | [Launch strategy market research](launch-market-research.md) | Demand, pricing, competitors and willingness to pay, every number sourced |
