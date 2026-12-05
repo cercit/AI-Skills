@@ -1,6 +1,6 @@
 # Agents
 
-Nine Claude Code subagents I use day to day. Each is one Markdown file: copy it into `.claude/agents/` in your project (or `~/.claude/agents/` for all projects) and Claude can hand matching work to it.
+Ten Claude Code subagents I use day to day. Each is one Markdown file: copy it into `.claude/agents/` in your project (or `~/.claude/agents/` for all projects) and Claude can hand matching work to it.
 
 | Agent | What it does |
 |---|---|
@@ -13,6 +13,7 @@ Nine Claude Code subagents I use day to day. Each is one Markdown file: copy it 
 | [print](print.md) | Dense, measured PDFs with no half-empty pages, using [pagefit](https://github.com/cercit/pagefit) |
 | [coin-research](coin-research.md) | Coin series research and collection gaps from a Numista export |
 | [haiku-helper](haiku-helper.md) | A cheap helper for small file jobs, on the Haiku model |
+| [research-agent](research-agent.md) | Delegated web research: one prompt in, a fact-checked report out (needs the research-agent skill) |
 
 Two habits run through all of them: lead with the answer in plain language, and keep confidential company numbers on your own machine rather than sending them to a cloud model.
 

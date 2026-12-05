@@ -1,10 +1,10 @@
 # AI skills, agents and prompts by Sameer Mittimani
 
-Also in this repo: [9 Claude Code agents](agents/) and [6 question-led prompts](prompts/) for ChatGPT, Gemini or Claude.
+Also in this repo: [10 Claude Code agents](agents/) and [6 question-led prompts](prompts/) for ChatGPT, Gemini or Claude.
 
 ## Skills
 
-Nine AI skills (for Claude) I built for my own work in auto finance, product management and a few hobbies. Each folder is one skill. Drop a folder into `~/.claude/skills/` (Claude Code) or zip it and upload it in claude.ai under Settings → Capabilities → Skills.
+Ten AI skills (for Claude) I built for my own work in auto finance, product management and a few hobbies. Each folder is one skill. Drop a folder into `~/.claude/skills/` (Claude Code) or zip it and upload it in claude.ai under Settings → Capabilities → Skills.
 
 Fill in the `<placeholders>` in a skill before you use it. None of them ship with my personal details.
 
@@ -19,6 +19,7 @@ Fill in the `<placeholders>` in a skill before you use it. None of them ship wit
 | [route](route/) | Picks where a task should go (Claude, Gemini, a local model, an agent runner) with a privacy check first. | Copy `ROUTING.example.md` to `ROUTING.md` and edit. |
 | [coin-plan](coin-plan/) | Coin collection gap analysis and shopping lists from a Numista CSV export. | Fill the Collector profile. |
 | [a5-coin](a5-coin/) | Print-ready A5 Filofax coin checklists (grayscale, 6-hole punch). | Carlito font installed. |
+| [research-agent](research-agent/) | Deep web research that ends in a fact-checked markdown report: every claim logged with a dated source, a separate fact-check pass, saved as a local git folder. Works in Claude Code and other agents. | Python 3. Optional: set where reports are saved. |
 
 ## Credits and licences
 
