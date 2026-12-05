@@ -1,6 +1,6 @@
 # AI skills, agents and prompts by Sameer Mittimani
 
-Also in this repo: [10 Claude Code agents](agents/) and [6 question-led prompts](prompts/) for ChatGPT, Gemini or Claude.
+Also in this repo: [10 Claude Code agents](agents/) and [7 question-led prompts](prompts/) for ChatGPT, Gemini or Claude.
 
 ## Skills
 
