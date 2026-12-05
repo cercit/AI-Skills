@@ -1,6 +1,6 @@
 # Agents
 
-Ten Claude Code subagents I use day to day. Each is one Markdown file: copy it into `.claude/agents/` in your project (or `~/.claude/agents/` for all projects) and Claude can hand matching work to it.
+Eight Claude Code subagents I use day to day. Each is one Markdown file: copy it into `.claude/agents/` in your project (or `~/.claude/agents/` for all projects) and Claude can hand matching work to it.
 
 | Agent | What it does |
 |---|---|
@@ -11,9 +11,7 @@ Ten Claude Code subagents I use day to day. Each is one Markdown file: copy it i
 | [finance-modeling](finance-modeling.md) | Budgets, forecasts, ROI, unit economics, pricing |
 | [linkedin-post](linkedin-post.md) | LinkedIn drafts and hooks in your own voice; never posts |
 | [print](print.md) | Dense, measured PDFs with no half-empty pages, using [pagefit](https://github.com/cercit/pagefit) |
-| [coin-research](coin-research.md) | Coin series research and collection gaps from a Numista export |
 | [haiku-helper](haiku-helper.md) | A cheap helper for small file jobs, on the Haiku model |
-| [research-agent](research-agent.md) | Delegated web research: one prompt in, a fact-checked report out (needs the research-agent skill) |
 
 Two habits run through all of them: lead with the answer in plain language, and keep confidential company numbers on your own machine rather than sending them to a cloud model.
 
@@ -27,3 +25,5 @@ The files are in Claude Code's format: a short header (`name`, `description`, `t
 - **Cursor:** save the text below the header as a rule in `.cursor/rules/<name>.mdc`. Put the agent's `description` line in the rule's description so Cursor picks it up when a task matches, or mention the rule with `@` when you want it.
 
 Drop the `tools` and `model` lines in both cases. Settings like "use the Haiku model" only apply in Claude Code.
+
+Looking for coin collection research or deep web research? Those live as skills: [coin-plan](../coin-plan/) and [research-agent](../research-agent/) (which also ships a ready-made agent file).

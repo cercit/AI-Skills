@@ -20,7 +20,7 @@ To change the save location: `python install.py --root D:\SomeFolder`.
 /research-agent <paste the whole prompt>
 ```
 
-Runs inline in your session. It also exists as an agent named `research-agent`, but only use that when you ask for a delegated run (subagents cost more tokens).
+Runs inline in your session. It also exists as an agent named `research-agent` (`agent.md` in this folder, or built by `install.py`), but only use that when you ask for a delegated run (subagents cost more tokens).
 
 **Antigravity (agy)**
 

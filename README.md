@@ -1,6 +1,6 @@
 # AI skills, agents and prompts by Sameer Mittimani
 
-Also in this repo: [10 Claude Code agents](agents/) and [7 question-led prompts](prompts/) for ChatGPT, Gemini or Claude.
+Also in this repo: [8 Claude Code agents](agents/) and [7 question-led prompts](prompts/) for ChatGPT, Gemini or Claude.
 
 ## Skills
 
@@ -20,6 +20,22 @@ Fill in the `<placeholders>` in a skill before you use it. None of them ship wit
 | [coin-plan](coin-plan/) | Coin collection gap analysis and shopping lists from a Numista CSV export. | Fill the Collector profile. |
 | [a5-coin](a5-coin/) | Print-ready A5 Filofax coin checklists (grayscale, 6-hole punch). | Carlito font installed. |
 | [research-agent](research-agent/) | Deep web research that ends in a fact-checked markdown report: every claim logged with a dated source, a separate fact-check pass, saved as a local git folder. Works in Claude Code and other agents. | Python 3. Optional: set where reports are saved. |
+
+## Which one do I need?
+
+A few of these sit close together. The difference:
+
+| If you want… | Use |
+|---|---|
+| Only to strip AI-sounding phrases from a draft | **sam** |
+| The same clean-up, plus writing in your own voice | **human** (includes everything in sam) |
+| Just the first 1-3 lines of a LinkedIn post | **linkedin** skill |
+| A whole LinkedIn post, carousel or profile text | **linkedin-post** agent |
+| Gaps in a coin collection and what to buy next | **coin-plan** |
+| A printable A5 checklist of a coin series | **a5-coin** |
+| Printable pages of coin photos | **coin-image-grid-pdf** prompt |
+| One product researched in depth | **product-teardown** prompt, or the **research-agent** skill to save a fact-checked report |
+| Two companies compared side by side | **company-teardown-research** prompt |
 
 ## Credits and licences
 
