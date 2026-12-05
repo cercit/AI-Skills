@@ -4,7 +4,7 @@ Also in this repo: [8 Claude Code agents](agents/) and [7 question-led prompts](
 
 ## Skills
 
-Ten AI skills (for Claude) I built for my own work in auto finance, product management and a few hobbies. Each folder is one skill. Drop a folder into `~/.claude/skills/` (Claude Code) or zip it and upload it in claude.ai under Settings → Capabilities → Skills.
+Twelve AI skills (for Claude) I built for my own work in auto finance, product management and a few hobbies. Each folder is one skill. Drop a folder into `~/.claude/skills/` (Claude Code) or zip it and upload it in claude.ai under Settings → Capabilities → Skills.
 
 Fill in the `<placeholders>` in a skill before you use it. None of them ship with my personal details.
 
@@ -20,6 +20,8 @@ Fill in the `<placeholders>` in a skill before you use it. None of them ship wit
 | [coin-plan](coin-plan/) | Coin collection gap analysis and shopping lists from a Numista CSV export. | Fill the Collector profile. |
 | [a5-coin](a5-coin/) | Print-ready A5 Filofax coin checklists (grayscale, 6-hole punch). | Carlito font installed. |
 | [research-agent](research-agent/) | Deep web research that ends in a fact-checked markdown report: every claim logged with a dated source, a separate fact-check pass, saved as a local git folder. Works in Claude Code and other agents. | Python 3. Optional: set where reports are saved. |
+| [mom-maker](mom-maker/) | One-page executive Minutes of Meeting from a transcript or Teams meeting: fixed 7-section format, decisions kept apart from maybes, owners and dates never invented, plus a covering email draft. | None. Works in Claude or Microsoft Copilot. |
+| [vibe-check](vibe-check/) | Library-first coding check: use a library before writing custom code, justify every custom line, remove dead code, self-review, and pass the build before saying done. | None. |
 
 ## Which one do I need?
 
@@ -27,6 +29,8 @@ A few of these sit close together. The difference:
 
 | If you want… | Use |
 |---|---|
+| Quick notes, decisions and action items from a meeting | **meeting-notes** agent |
+| A formal one-page MoM for senior management, with a covering email | **mom-maker** skill |
 | Only to strip AI-sounding phrases from a draft | **sam** |
 | The same clean-up, plus writing in your own voice | **human** (includes everything in sam) |
 | Just the first 1-3 lines of a LinkedIn post | **linkedin** skill |
