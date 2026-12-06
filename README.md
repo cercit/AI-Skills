@@ -4,7 +4,7 @@ Also in this repo: [8 Claude Code agents](agents/) and [8 question-led prompts](
 
 ## Skills
 
-Twelve AI skills (for Claude) I built for my own work in auto finance, product management and a few hobbies. Each folder is one skill. Drop a folder into `~/.claude/skills/` (Claude Code) or zip it and upload it in claude.ai under Settings → Capabilities → Skills.
+Thirteen AI skills (for Claude) I built for my own work in auto finance, product management and a few hobbies. Each folder is one skill. Drop a folder into `~/.claude/skills/` (Claude Code) or zip it and upload it in claude.ai under Settings → Capabilities → Skills.
 
 Fill in the `<placeholders>` in a skill before you use it. None of them ship with my personal details.
 
@@ -22,6 +22,7 @@ Fill in the `<placeholders>` in a skill before you use it. None of them ship wit
 | [research-agent](research-agent/) | Deep web research that ends in a fact-checked markdown report: every claim logged with a dated source, a separate fact-check pass, saved as a local git folder. Works in Claude Code and other agents. | Python 3. Optional: set where reports are saved. |
 | [mom-maker](mom-maker/) | One-page executive Minutes of Meeting from a transcript or Teams meeting: fixed 7-section format, decisions kept apart from maybes, owners and dates never invented, plus a covering email draft. | None. Works in Claude or Microsoft Copilot. |
 | [vibe-check](vibe-check/) | Library-first coding check: use a library before writing custom code, justify every custom line, remove dead code, self-review, and pass the build before saying done. | None. |
+| [prompt-tuner](prompt-tuner/) | Weekly AI scout for your prompt library: finds the past week's official AI news, prompting tips and proven use cases (with sources), writes a digest, then makes a few careful edits to your saved prompts, keeping old versions and a changelog. Best as a weekly scheduled task. | Fill the Setup table (library and digest folders, your fields). |
 
 ## Which one do I need?
 
@@ -40,6 +41,8 @@ A few of these sit close together. The difference:
 | Printable pages of coin photos | **coin-image-grid-pdf** prompt |
 | One product researched in depth | **product-teardown** prompt, or the **research-agent** skill to save a fact-checked report |
 | Two companies compared side by side | **company-teardown-research** prompt |
+| A weekly AI news round-up you paste into Gemini or ChatGPT | **weekly-ai-briefing** prompt |
+| That round-up checked and used to update your own prompt library | **prompt-tuner** skill |
 
 ## Credits and licences
 
