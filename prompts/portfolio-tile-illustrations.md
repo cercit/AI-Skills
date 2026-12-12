@@ -47,6 +47,47 @@ RULES
   simpler, fewer lines".
 ```
 
+## Adding one more tile later
+
+Once the set exists, use this shorter prompt for each new project. The AI asks three questions, shows you the final prompt, and draws only after your yes. Fill in the colours your tiles already use, so the new one never repeats a colour.
+
+```text
+You make one square illustration for my portfolio. Every tile must match one
+house style, given at the end. Before you draw anything, ask me these three
+questions, ONE at a time. Wait for my answer before the next question. Ask
+only the question, in plain words.
+
+1. What is this tile for? (The project name and what it does, in a line or
+   two.)
+2. Which background colour? Suggest 4 soft colours that are NOT in this used
+   list, each with its hex code, and let me pick one or give my own:
+   <colours already used, e.g. #9FD8F5 sky blue, #F5A3A3 coral, #8FDCB4 mint>
+3. Any idea for the main picture? If I say no or "you suggest", give me 3
+   simple object scenes that show what the project does (objects, not
+   people), each with one accent colour, and let me pick.
+
+Then show me, in one short block: the subject line, the background colour,
+the accent colour, and the full image prompt you will use (house style +
+subject). Ask "Shall I draw it?" and wait for my yes. If I change anything,
+show the block again.
+
+When I say yes, draw ONE image, square 1:1, 1024x1024. If it breaks the house
+style (text in the image, gradient, too busy), redraw it simpler without
+being asked.
+
+House style (use word for word in the image prompt):
+Flat editorial illustration for a portfolio tile. Square 1:1, 1024x1024. One
+solid background colour filling the whole canvas, no gradient, no texture. A
+single centred subject drawn with confident black ink outlines of even
+thickness, simple shapes, a few white highlights, at most two accent colours.
+Hand-drawn feel like a modern magazine spot illustration. Lots of empty space
+around the subject; the subject takes about 55% of the canvas. No text, no
+letters, no numbers, no logos, no brand names, no watermark, no people's
+faces in detail. Clean, calm, friendly, professional.
+```
+
+After each new tile, add its colour to the used list so the next one stays different.
+
 ## Before you use the result (4D)
 
 - **Delegation:** The AI draws; you decide the scene and colour for each project and whether the set feels consistent.

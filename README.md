@@ -4,7 +4,7 @@ Also in this repo: [8 Claude Code agents](agents/) and [8 question-led prompts](
 
 ## Skills
 
-Thirteen AI skills (for Claude) I built for my own work in auto finance, product management and a few hobbies. Each folder is one skill. Drop a folder into `~/.claude/skills/` (Claude Code) or zip it and upload it in claude.ai under Settings → Capabilities → Skills.
+Fourteen AI skills (for Claude) I built for my own work in auto finance, product management and a few hobbies. Each folder is one skill. Drop a folder into `~/.claude/skills/` (Claude Code) or zip it and upload it in claude.ai under Settings → Capabilities → Skills.
 
 Fill in the `<placeholders>` in a skill before you use it. None of them ship with my personal details.
 
@@ -23,6 +23,7 @@ Fill in the `<placeholders>` in a skill before you use it. None of them ship wit
 | [mom-maker](mom-maker/) | One-page executive Minutes of Meeting from a transcript or Teams meeting: fixed 7-section format, decisions kept apart from maybes, owners and dates never invented, plus a covering email draft. | None. Works in Claude or Microsoft Copilot. |
 | [vibe-check](vibe-check/) | Library-first coding check: use a library before writing custom code, justify every custom line, remove dead code, self-review, and pass the build before saying done. | None. |
 | [prompt-tuner](prompt-tuner/) | Weekly AI scout for your prompt library: finds the past week's official AI news, prompting tips and proven use cases (with sources), writes a digest, then makes a few careful edits to your saved prompts, keeping old versions and a changelog. Best as a weekly scheduled task. | Fill the Setup table (library and digest folders, your fields). |
+| [my-money](https://github.com/cercit/my-money-skill) | A private money app built on your own laptop around a passbook: one real balance, every payment in and out with its reason. Setup is an interview, so it builds only the parts you want (budget, card due dates, streaks, nudges, investments, credit score). Daily 6 AM update. Lives in its own repo. | Python 3. Windows or Mac, with Claude Code, Codex or Antigravity. See its HOW-TO-USE. |
 
 ## Which one do I need?
 
@@ -43,6 +44,7 @@ A few of these sit close together. The difference:
 | Two companies compared side by side | **company-teardown-research** prompt |
 | A weekly AI news round-up you paste into Gemini or ChatGPT | **weekly-ai-briefing** prompt |
 | That round-up checked and used to update your own prompt library | **prompt-tuner** skill |
+| Your own spending explained every morning, from your bank statements | **my-money** skill |
 
 ## Credits and licences
 

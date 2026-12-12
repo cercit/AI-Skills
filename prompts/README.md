@@ -20,4 +20,4 @@ Every prompt follows Anthropic's **4D AI Fluency framework**: the prompt itself 
 | [Simulated interviews](simulated-interviews.md) | AI role-played users to sharpen hypotheses (clearly labelled, never evidence) |
 | [Launch strategy market research](launch-market-research.md) | Demand, pricing, competitors and willingness to pay, every number sourced |
 | [Coin image grid PDF](coin-image-grid-pdf.md) | Numista images laid out as printable binder pages (Claude Code) |
-| [Matching portfolio tiles](portfolio-tile-illustrations.md) | A set of square illustrations in one shared style |
+| [Matching portfolio tiles](portfolio-tile-illustrations.md) | A set of square illustrations in one shared style, plus a short ask-first prompt for each new tile |
