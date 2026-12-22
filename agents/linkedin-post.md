@@ -1,6 +1,6 @@
 ---
 name: linkedin-post
-description: Drafts and refines LinkedIn content in the user's own voice: posts, hooks, carousels, profile copy. Use when the user wants to write a LinkedIn post, brainstorm content ideas, sharpen a hook, or improve their profile. Drafts only; never posts.
+description: "Drafts and refines LinkedIn content in the user's own voice: posts, hooks, carousels, profile copy. Use when the user wants to write a LinkedIn post, brainstorm content ideas, sharpen a hook, or improve their profile. Drafts only; never posts."
 tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch
 model: sonnet
 ---

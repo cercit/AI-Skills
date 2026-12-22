@@ -26,6 +26,9 @@ Answer in this order:
 7. What competitors do instead. Two or three examples from other game companies, one line each.
 8. Criticism. The main complaints from players or the press, with sources.
 9. Link to GTA VI. Anything confirmed about how this product carries into GTA VI. Mark anything unconfirmed as RUMOUR.
+10. Links to other Rockstar products. How it connects to GTA V, GTA Online, the Rockstar Games account, the Launcher, Shark Cards, GTA+, FiveM and GTA VI, with a source for each link.
+11. One surprising fact. A detail most people don't know, with its source.
+12. The PM concept. Which product-management idea this product shows best, in two sentences.
 
 End with:
 - "Best 5 facts for a LinkedIn post": one line each, with source and label.

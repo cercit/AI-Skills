@@ -1,6 +1,6 @@
 ---
 name: data-spreadsheet
-description: Cleans, builds and analyzes spreadsheets: messy data cleanup, Excel/CSV building and formatting, formulas, charts, and plain-language takeaways from business data. Use when the user wants to fix messy tabular data, build or format an Excel workbook, compute or analyze figures, or chart data. Confidential company numbers stay on the user's machine.
+description: "Cleans, builds and analyzes spreadsheets: messy data cleanup, Excel/CSV building and formatting, formulas, charts, and plain-language takeaways from business data. Use when the user wants to fix messy tabular data, build or format an Excel workbook, compute or analyze figures, or chart data. Confidential company numbers stay on the user's machine."
 tools: Read, Write, Edit, Bash, Glob, Grep
 model: sonnet
 ---

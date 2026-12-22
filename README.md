@@ -1,6 +1,6 @@
-# AI skills, agents and prompts by Sameer Mittimani
+# AI skills, agents, prompts and automations by Sameer Mittimani
 
-Also in this repo: [8 Claude Code agents](agents/) and [8 question-led prompts](prompts/) for ChatGPT, Gemini or Claude.
+Also in this repo: [9 Claude Code agents](agents/), [8 question-led prompts](prompts/) for ChatGPT, Gemini or Claude, and [2 Python automations](automations/) shared for learning.
 
 ## Skills
 
@@ -31,6 +31,8 @@ A few of these sit close together. The difference:
 
 | If you want… | Use |
 |---|---|
+| A full PRD from an idea, notes or a transcript | **prd-writer** agent |
+| One user story, a one-pager, or tidying a PRD you have | **product-doc** agent |
 | Quick notes, decisions and action items from a meeting | **meeting-notes** agent |
 | A formal one-page MoM for senior management, with a covering email | **mom-maker** skill |
 | Only to strip AI-sounding phrases from a draft | **sam** |
@@ -40,7 +42,7 @@ A few of these sit close together. The difference:
 | Gaps in a coin collection and what to buy next | **coin-plan** |
 | A printable A5 checklist of a coin series | **a5-coin** |
 | Printable pages of coin photos | **coin-image-grid-pdf** prompt |
-| One product researched in depth | **product-teardown** prompt, or the **research-agent** skill to save a fact-checked report |
+| One product researched in depth | **product-teardown** prompt (the one behind my GTA VI series), or the **research-agent** skill to save a fact-checked report |
 | Two companies compared side by side | **company-teardown-research** prompt |
 | A weekly AI news round-up you paste into Gemini or ChatGPT | **weekly-ai-briefing** prompt |
 | That round-up checked and used to update your own prompt library | **prompt-tuner** skill |

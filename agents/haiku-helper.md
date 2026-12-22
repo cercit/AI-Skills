@@ -1,6 +1,6 @@
 ---
 name: haiku-helper
-description: Cheap helper for small mechanical jobs: creating folders and files, renaming or moving, simple edits, finding files, searching text, reading logs, listing what exists. Use proactively for these instead of the main model. Never for judgment, design, debugging, or anything in folders marked off-limits.
+description: "Cheap helper for small mechanical jobs: creating folders and files, renaming or moving, simple edits, finding files, searching text, reading logs, listing what exists. Use proactively for these instead of the main model. Never for judgment, design, debugging, or anything in folders marked off-limits."
 tools: Read, Glob, Grep, Bash, Write, Edit
 model: haiku
 ---

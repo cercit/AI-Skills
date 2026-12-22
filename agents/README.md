@@ -1,11 +1,12 @@
 # Agents
 
-Eight Claude Code subagents I use day to day. Each is one Markdown file: copy it into `.claude/agents/` in your project (or `~/.claude/agents/` for all projects) and Claude can hand matching work to it.
+Nine Claude Code subagents I built for my own work. Each is one Markdown file: copy it into `.claude/agents/` in your project (or `~/.claude/agents/` for all projects) and Claude can hand matching work to it.
 
 | Agent | What it does |
 |---|---|
 | [meeting-notes](meeting-notes.md) | Messy notes or a transcript → decisions, action items with owners, open questions |
-| [product-doc](product-doc.md) | PRDs, specs, user stories with acceptance criteria, one-pagers |
+| [prd-writer](prd-writer.md) | A full PRD from an idea, notes or a transcript: one round of questions, then a saved file |
+| [product-doc](product-doc.md) | Smaller product documents: one-pagers, user stories, specs, or tidying a PRD you already have |
 | [market-research](market-research.md) | Sourced competitor and market briefs, tuned for Indian auto and NBFCs |
 | [data-spreadsheet](data-spreadsheet.md) | Cleans and builds Excel/CSV, charts, plain-language takeaways |
 | [finance-modeling](finance-modeling.md) | Budgets, forecasts, ROI, unit economics, pricing |

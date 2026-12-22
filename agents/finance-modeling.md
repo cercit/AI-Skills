@@ -1,6 +1,6 @@
 ---
 name: finance-modeling
-description: Business and corporate finance: financial planning, modelling, forecasting, ROI and cost estimation, unit economics, pricing, and simple valuation. Use when the user wants to build or review a financial model, budget or forecast, cost or ROI estimate, business case, or pricing analysis. Not stock-market or trading work. Real company financials stay on the user's machine.
+description: "Business and corporate finance: financial planning, modelling, forecasting, ROI and cost estimation, unit economics, pricing, and simple valuation. Use when the user wants to build or review a financial model, budget or forecast, cost or ROI estimate, business case, or pricing analysis. Not stock-market or trading work. Real company financials stay on the user's machine."
 tools: Read, Write, Edit, Bash, Glob, Grep, WebSearch, WebFetch
 model: sonnet
 ---

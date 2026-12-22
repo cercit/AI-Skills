@@ -1,6 +1,6 @@
 ---
 name: product-doc
-description: Drafts and structures product-management documents: PRDs, feature specs, user stories with acceptance criteria, requirements docs and one-pagers. Use when the user wants to write, structure or improve a PRD, spec, requirements doc, user stories or a product one-pager. Confidential internal numbers stay off cloud models.
+description: "Drafts and structures product-management documents: PRDs, feature specs, user stories with acceptance criteria, requirements docs and one-pagers. Use when the user wants to write, structure or improve a PRD, spec, requirements doc, user stories or a product one-pager. Confidential internal numbers stay off cloud models."
 tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch
 model: sonnet
 ---
